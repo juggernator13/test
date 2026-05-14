@@ -3,9 +3,14 @@ import string
 import pyperclip
 
 password_length = int(input("Password length: "))
+
+digits = string.digits
+letters = string.ascii_letters
+symbols = string.punctuation
+
 password = ""
 for i in range(password_length):
-    password += random.choice(string.ascii_letters)
+    password += random.choice(digits + letters + symbols)
 
 print(password)
 
